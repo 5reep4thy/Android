@@ -1,0 +1,3 @@
+[submodule "GIP"]
+	path = GIP
+	url = ../GIP.git
