@@ -1,2 +1,6 @@
 .DS_Store
 .idea/
+/gmail_auth/
+client_secret*.json
+.env
+*.jks

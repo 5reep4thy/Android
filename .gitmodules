@@ -1,3 +1,6 @@
 [submodule "GIP"]
 	path = GIP
 	url = ../GIP.git
+[submodule "ormas"]
+	path = ormas
+	url = ../ormas.git
