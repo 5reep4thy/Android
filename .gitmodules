@@ -4,3 +4,6 @@
 [submodule "ormas"]
 	path = ormas
 	url = ../ormas.git
+[submodule "Guudam"]
+	path = Guudam
+	url = ../Guudam.git
